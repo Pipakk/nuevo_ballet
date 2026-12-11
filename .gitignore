@@ -1,0 +1,9 @@
+# Notas internas y material de trabajo (no forman parte de la web)
+brief.md
+referencias/
+__pycache__/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
