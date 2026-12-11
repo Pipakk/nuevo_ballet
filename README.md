@@ -1,4 +1,4 @@
-# Nuevo Ballet Español — web
+# Nuevo Ballet Español — web 
 
 Web de una sola página de la compañía Nuevo Ballet Español: compañía de danza, Escuela de Danza Ciudad de Móstoles, producción y gestión, y eventos.
 
